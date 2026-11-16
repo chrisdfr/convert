@@ -1,0 +1,28 @@
+{
+    "name": "chrisdfr/convert",
+    "description": "Conversion d'unités en ligne de commandes (température, distance, poids, vitesse)",
+    "type": "project",
+    "license": "GPL-3.0-or-later",
+    "autoload": {
+        "psr-4": {
+            "ChrisDfr\\Convert\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Christophe Dufour",
+            "email": "chrisdfr@proximus.be"
+        }
+    ],
+    "require": {
+        "chrisdfr/unitconvert": "@dev"
+    },
+    "repositories": [{
+        "name": "package",
+        "type": "path",
+        "url": "/home/christophe/SynologyLinux/dev/php/unitconvert"
+    }],
+    "require-dev": {
+        "symfony/var-dumper": "^8.1"
+    }
+}
