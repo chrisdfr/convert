@@ -4,15 +4,62 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "3a93f86ef7a0b47a15deea45df1a5ce7",
+    "content-hash": "d349584a935dca212143dad4847d31df",
     "packages": [
+        {
+            "name": "chrisdfr/getoptions",
+            "version": "v1.0.5",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/chrisdfr/getoptions.git",
+                "reference": "7bbd72fbd02b1642f6e40c62e329d08dc08a935a"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/chrisdfr/getoptions/zipball/7bbd72fbd02b1642f6e40c62e329d08dc08a935a",
+                "reference": "7bbd72fbd02b1642f6e40c62e329d08dc08a935a",
+                "shasum": ""
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "ChrisDfr\\GetOptions\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "LGPL-2.1-or-later"
+            ],
+            "authors": [
+                {
+                    "name": "Christophe Dufour",
+                    "email": "blackfox@proximus.be"
+                }
+            ],
+            "description": "GetOptions permet de gérer les options passées en ligne de commande un script PHP",
+            "keywords": [
+                "argument",
+                "argv",
+                "command",
+                "getopt",
+                "getoptions",
+                "getopts",
+                "php-cli"
+            ],
+            "support": {
+                "issues": "https://github.com/chrisdfr/getoptions/issues",
+                "source": "https://github.com/chrisdfr/getoptions/tree/v1.0.5"
+            },
+            "time": "2026-11-27T21:00:35+00:00",
+            "published-time": "2026-11-27T21:02:39+00:00"
+        },
         {
             "name": "chrisdfr/unitconvert",
             "version": "dev-main",
             "dist": {
                 "type": "path",
                 "url": "/home/christophe/SynologyLinux/dev/php/unitconvert",
-                "reference": "23816651a11687998488ca4674c42413acc8b5b8"
+                "reference": "d11dea4539cdbdb1ac99d40063829ea1db3f6d74"
             },
             "type": "library",
             "autoload": {

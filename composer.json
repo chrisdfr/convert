@@ -15,7 +15,8 @@
         }
     ],
     "require": {
-        "chrisdfr/unitconvert": "@dev"
+        "chrisdfr/unitconvert": "@dev",
+        "chrisdfr/getoptions": "^1.0"
     },
     "repositories": [{
         "name": "package",
