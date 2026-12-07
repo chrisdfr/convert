@@ -9,6 +9,7 @@ declare(strict_types=1);
 namespace ChrisDfr\Convert;
 
 use ChrisDfr\GetOptions\GetOptions;
+use ChrisDfr\UnitConvert\Mass\Mass;
 use ChrisDfr\UnitConvert\Temperature\Temperature;
 use RuntimeException;
 
@@ -80,12 +81,20 @@ class Convert
         $arg = GetOptions::$positional[0];
 
         if(preg_match($pattern, $arg, $matches)) {
-            $temp = (float)$matches[1];
+            $value = (float)$matches[1];
             $from = strtoupper($matches[3]);
             $to = strtoupper($matches[4]);
 
             if(in_array($from, ['C', 'K', 'F'])) {
-                $result = Temperature::convert($temp, $from, $to);
+                $result = Temperature::convert($value, $from, $to);
+                $from = '°' . $from;
+                $to = '°' . $to;
+            }
+            elseif(in_array($from, ['MG', 'CG', 'DG', 'G', 'DAG', 'HG', 'KG', 'T'])) {
+                $result = Mass::convert($value, $from, $to, 6);
+            }
+            else {
+                throw new RuntimeException("Echec de l'analyse de la chaine: $arg");
             }
         }
         else {
@@ -94,7 +103,7 @@ class Convert
         
         echo match($this->quiet) {
             true => $result,
-            default => $temp . '°' . $from . ' equivaux à ' . $result . '°' . $to,
+            default => $value . $from . ' equivaux à ' . $result . $to,
         };
     }
 
